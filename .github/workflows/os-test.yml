@@ -16,4 +16,4 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Windows tests
-        run: echo "Running tests on Windows"
+        run: echo "Running tests on Windowss"
